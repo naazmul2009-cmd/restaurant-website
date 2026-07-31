@@ -1,39 +1,25 @@
 function Reviews() {
 
-  const reviews = [
-    "Amazing food and service!",
-    "Best restaurant experience.",
-    "Loved the taste!"
-  ];
-
-
   return (
-    <section className="px-8 py-20">
+    <section className="px-8 py-20 text-center">
 
-      <h2 className="text-4xl font-bold">
+      <h2 className="text-5xl font-bold">
         Customer Reviews
       </h2>
 
 
-      <div className="grid md:grid-cols-3 gap-6 mt-10">
+      <div className="mt-10 bg-white/10 p-10 rounded-3xl">
 
-        {reviews.map((review) => (
+        <p className="text-xl text-gray-300">
+          "Amazing food and great service!"
+        </p>
 
-          <div className="bg-gray-900 p-6 rounded-2xl">
-
-            <p>
-              ⭐⭐⭐⭐⭐
-            </p>
-
-            <p className="mt-4 text-gray-300">
-              {review}
-            </p>
-
-          </div>
-
-        ))}
+        <h3 className="mt-5 font-bold">
+          - Happy Customer
+        </h3>
 
       </div>
+
 
     </section>
   );

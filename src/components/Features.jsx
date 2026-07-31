@@ -1,27 +1,26 @@
 function Features() {
-
-  const items = [
-    "Fresh Ingredients",
-    "Fast Delivery",
-    "Premium Quality"
-  ];
-
-
   return (
-    <section className="px-8 py-20">
+    <section className="px-8 py-20 grid md:grid-cols-3 gap-8">
 
-      <div className="grid md:grid-cols-3 gap-6">
+      <div className="bg-white/10 p-8 rounded-3xl">
+        <h2 className="text-2xl font-bold">Fresh Food</h2>
+        <p className="text-gray-400 mt-3">
+          Quality ingredients everyday.
+        </p>
+      </div>
 
-        {items.map((item)=>(
-          <div className="bg-gray-900 p-8 rounded-3xl text-center">
+      <div className="bg-white/10 p-8 rounded-3xl">
+        <h2 className="text-2xl font-bold">Fast Service</h2>
+        <p className="text-gray-400 mt-3">
+          Quick and professional service.
+        </p>
+      </div>
 
-            <h3 className="text-2xl font-bold">
-              {item}
-            </h3>
-
-          </div>
-        ))}
-
+      <div className="bg-white/10 p-8 rounded-3xl">
+        <h2 className="text-2xl font-bold">Premium Taste</h2>
+        <p className="text-gray-400 mt-3">
+          Unforgettable experience.
+        </p>
       </div>
 
     </section>
